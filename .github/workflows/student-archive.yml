@@ -51,7 +51,7 @@ jobs:
         env:
           LTG_ARCHIVE_DB_DRILL: 'true'
       - name: Obtain short-lived AWS archive access
-        uses: aws-actions/configure-aws-credentials@61815dcd50bd041e203e49132bacad1fd04d2708
+        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5
         with:
           aws-region: us-east-2
           role-to-assume: arn:aws:iam::551626544567:role/ltg-production-student-archive
