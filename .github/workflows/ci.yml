@@ -50,12 +50,6 @@ jobs:
       - name: Migration filename guard
         run: npm run check:migrations
 
-      - name: Prepare patched transitive dependency lockfile (temporary diagnostic)
-        run: |
-          npm pkg set overrides.cross-spawn=7.1.1
-          npm install --package-lock-only --ignore-scripts --no-audit
-          git diff -- package.json package-lock.json
-
       - name: Dependency security audit
         run: npm audit --audit-level=high
 
