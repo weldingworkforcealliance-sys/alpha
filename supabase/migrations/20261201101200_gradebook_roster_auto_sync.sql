@@ -42,15 +42,15 @@ CREATE OR REPLACE FUNCTION private.sync_pair_gradebook_rosters_trigger()
 RETURNS trigger LANGUAGE plpgsql SECURITY DEFINER SET search_path = ''
 AS $function$
 BEGIN
-  IF TG_OP IN ('UPDATE', 'DELETE') THEN
+  IF TG_OP = 'DELETE' THEN
     PERFORM private.sync_pair_gradebook_rosters(OLD.pair_id);
-  END IF;
-  IF TG_OP IN ('UPDATE', 'INSERT') THEN
-    IF TG_OP <> 'UPDATE' OR OLD.pair_id IS DISTINCT FROM NEW.pair_id THEN
-      PERFORM private.sync_pair_gradebook_rosters(NEW.pair_id);
-    ELSE
-      PERFORM private.sync_pair_gradebook_rosters(NEW.pair_id);
+  ELSIF TG_OP = 'UPDATE' THEN
+    IF OLD.pair_id IS DISTINCT FROM NEW.pair_id THEN
+      PERFORM private.sync_pair_gradebook_rosters(OLD.pair_id);
     END IF;
+    PERFORM private.sync_pair_gradebook_rosters(NEW.pair_id);
+  ELSE
+    PERFORM private.sync_pair_gradebook_rosters(NEW.pair_id);
   END IF;
   RETURN NULL;
 END;
@@ -88,9 +88,11 @@ CREATE OR REPLACE FUNCTION private.sync_gradebook_rosters_for_pair_activation()
 RETURNS trigger LANGUAGE plpgsql SECURITY DEFINER SET search_path = ''
 AS $function$
 BEGIN
-  IF TG_OP = 'INSERT' OR OLD.active IS DISTINCT FROM NEW.active OR
-     OLD.primary_section_id IS DISTINCT FROM NEW.primary_section_id OR
-     OLD.completion_section_id IS DISTINCT FROM NEW.completion_section_id THEN
+  IF TG_OP = 'INSERT' THEN
+    PERFORM private.sync_pair_gradebook_rosters(NEW.id);
+  ELSIF OLD.active IS DISTINCT FROM NEW.active
+      OR OLD.primary_section_id IS DISTINCT FROM NEW.primary_section_id
+      OR OLD.completion_section_id IS DISTINCT FROM NEW.completion_section_id THEN
     PERFORM private.sync_pair_gradebook_rosters(NEW.id);
   END IF;
   RETURN NULL;
