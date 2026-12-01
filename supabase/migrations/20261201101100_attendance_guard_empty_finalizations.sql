@@ -147,7 +147,7 @@ begin
     )
   );
 end;
-$function$
+$function$;
 
 
 CREATE OR REPLACE FUNCTION public.run_class_end_of_day_cleanup(p_now timestamp with time zone DEFAULT now())
@@ -399,5 +399,4 @@ begin
     'local_time', v_local_time
   );
 end;
-$function$
-
+$function$;
