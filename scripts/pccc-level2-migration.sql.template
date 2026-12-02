@@ -1,0 +1,101 @@
+-- PCCC Day Level 2 only; same protected Genco syllabus authority.
+-- Registrar dates: Fall 6B Nov 9-Dec 19; Spring 6A Feb 3-Mar 19.
+DO $pccc$
+DECLARE
+ payload jsonb := $data$__PAYLOAD__$data$::jsonb;
+ co public.cohorts%ROWTYPE; src public.course_guides%ROWTYPE; sec public.sections%ROWTYPE;
+ rec public.course_guide_days%ROWTYPE; c jsonb; d jsonb; merged jsonb;
+ gid uuid; did uuid; bid uuid; sid uuid; code text; existing boolean;
+ k integer; t integer; lengths integer[]; expected date[]; actual date[];
+ types text[]:=ARRAY['opening','demonstration','guided_practice','assessment','closure'];
+ labels text[]:=ARRAY['Readiness','Focused demonstration','Guided and independent practice','Evidence review','Safe closeout'];
+ keys text[]:=ARRAY['opening_review','demonstration','guided_practice','assessment','record_link_expectation'];
+BEGIN
+ PERFORM pg_advisory_xact_lock(hashtext('pccc_day_level2_college_planners'));
+ SELECT ch.* INTO STRICT co FROM public.cohorts ch JOIN public.schools s ON s.id=ch.school_id
+ WHERE ch.cohort_code='PCCC-DAY-L2-2627' AND s.name IN ('Passaic County Community College','LTG Welding Demonstration School');
+ FOR c IN SELECT value FROM jsonb_array_elements(payload) LOOP
+  code='PCCC-DAY-L2-WLD'||(c->>'code')||'-2627';
+  SELECT g.* INTO STRICT src FROM public.course_guides g JOIN public.courses cr ON cr.id=g.course_id
+   WHERE g.school_id=co.school_id AND cr.course_code='WLD '||(c->>'code') AND g.version_label='GENCO-PVHS-L2-20261202-v1';
+  IF (SELECT count(*) FROM public.course_guide_days WHERE guide_id=src.id)<>(CASE WHEN (c->>'code')::integer<220 THEN 54 ELSE 55 END)
+   OR NOT EXISTS(SELECT 1 FROM public.course_curriculum WHERE id=src.curriculum_authority_id AND locked AND status='approved') THEN
+   RAISE EXCEPTION 'Source guide missing/incomplete: %',code; END IF;
+  SELECT id INTO gid FROM public.course_guides WHERE school_id=co.school_id AND course_id=src.course_id AND version_label=c->>'version' AND academic_year='2026-2027';
+  existing=FOUND;
+  IF NOT existing AND EXISTS(SELECT 1 FROM public.sections WHERE school_id=co.school_id AND section_code=code) THEN
+   RAISE EXCEPTION 'Target section already exists without this guide: %',code; END IF;
+  IF NOT EXISTS(SELECT 1 FROM public.instructional_blocks WHERE cohort_id=co.id AND block_number=(c->>'block')::integer) THEN
+   INSERT INTO public.instructional_blocks(school_id,cohort_id,block_number,block_name,planned_instructional_days,start_date,end_date,status)
+   VALUES(co.school_id,co.id,(c->>'block')::integer,'PCCC Day Level 2 — '||(c->>'session'),(c->>'count')::integer,(c->>'start')::date,(c->>'end')::date,'planned');
+  END IF;
+  SELECT id INTO STRICT bid FROM public.instructional_blocks WHERE cohort_id=co.id AND block_number=(c->>'block')::integer
+   AND start_date=(c->>'start')::date AND end_date=(c->>'end')::date AND planned_instructional_days=(c->>'count')::integer;
+  IF NOT existing THEN
+   INSERT INTO public.sections(school_id,course_id,cohort_id,term_id,section_code,section_name,start_date,end_date,status,planned_instructional_days,instructional_block_id,start_time,end_time,planned_minutes_per_day)
+   VALUES(co.school_id,src.course_id,co.id,co.term_id,code,'PCCC Day Level 2 - WLD '||(c->>'code')||' ('||(c->>'session')||')',(c->>'start')::date,(c->>'end')::date,'planned',(c->>'count')::integer,bid,
+    CASE WHEN (c->>'minutes')::integer=60 THEN TIME '11:30' ELSE TIME '12:30' END,
+    CASE WHEN (c->>'minutes')::integer=60 THEN TIME '12:30' ELSE TIME '16:30' END,(c->>'minutes')::integer) RETURNING id INTO sid;
+   INSERT INTO public.section_calendars(school_id,section_id,start_date,end_date,meeting_weekdays)
+   VALUES(co.school_id,sid,(c->>'start')::date,(c->>'end')::date,ARRAY[1,2,3,4]);
+   IF (c->>'code')::integer<220 THEN
+    INSERT INTO public.section_calendar_exceptions(school_id,section_id,exception_date,exception_type,reason,counts_as_teaching_day)
+    SELECT co.school_id,sid,x::date,'closed','PCCC Thanksgiving recess: no classes',false FROM generate_series(DATE '2026-11-25',DATE '2026-11-29',interval '1 day') x;
+   END IF;
+   INSERT INTO public.course_guides(school_id,course_id,guide_name,academic_year,version_label,planned_instructional_days,status,curriculum_authority_id,time_authority_model,authority_notes)
+   VALUES(co.school_id,src.course_id,'PCCC Day Level 2 WLD '||(c->>'code')||' — '||(c->>'session'),'2026-2027',c->>'version',(c->>'count')::integer,'active',src.curriculum_authority_id,'ltg_section',
+   'Owner-authorized condensed adaptation of '||src.version_label||'. All source topics retained; repeated attempts reduced to fit college contact time. No equivalence of contact hours or competency inferred. Registrar dates control Spring 6A (Feb 3-Mar 19) despite catalog discrepancy. '||src.authority_notes) RETURNING id INTO gid;
+  END IF;
+  SELECT * INTO STRICT sec FROM public.sections WHERE school_id=co.school_id AND section_code=code;
+  sid=sec.id;
+  IF sec.cohort_id<>co.id OR sec.course_id<>src.course_id OR sec.start_date<>(c->>'start')::date OR sec.end_date<>(c->>'end')::date
+   OR sec.planned_instructional_days<>(c->>'count')::integer OR sec.planned_minutes_per_day<>(c->>'minutes')::integer OR sec.status<>'planned' THEN
+   RAISE EXCEPTION 'Unexpected target state: %',code; END IF;
+  SELECT array_agg((x->>'date')::date ORDER BY (x->>'number')::integer) INTO expected FROM jsonb_array_elements(c->'days') x;
+  SELECT array_agg(v::date ORDER BY v) INTO actual FROM public.section_calendars cal
+   CROSS JOIN LATERAL generate_series(cal.start_date::timestamp,cal.end_date::timestamp,interval '1 day') v
+   WHERE cal.section_id=sid AND extract(isodow FROM v)::integer=ANY(cal.meeting_weekdays)
+   AND NOT EXISTS(SELECT 1 FROM public.section_calendar_exceptions e WHERE e.section_id=sid AND e.exception_date=v::date AND NOT e.counts_as_teaching_day);
+  IF actual IS DISTINCT FROM expected THEN RAISE EXCEPTION 'Calendar mismatch: %',code; END IF;
+  FOR d IN SELECT value FROM jsonb_array_elements(c->'days') LOOP
+   SELECT jsonb_object_agg(key,val) INTO merged FROM (
+    SELECT key,CASE WHEN count(DISTINCT value)=1 THEN min(value) ELSE string_agg('Source lesson '||x.planner_day_number||': '||value,E'\n\n' ORDER BY x.planner_day_number) END AS val
+    FROM public.course_guide_days x CROSS JOIN LATERAL jsonb_each_text(to_jsonb(x)) f
+    WHERE x.guide_id=src.id AND x.planner_day_number BETWEEN (d->>'first')::integer AND (d->>'last')::integer
+     AND key=ANY(ARRAY[__FIELD_ARRAY__]) GROUP BY key
+   ) combined;
+   merged=merged||jsonb_build_object('title',d->>'title','teaching_tips','Condensed college meeting: demonstrate shared steps once, reduce repeated attempts, preserve safety gates and required evidence. Carry unmet competence forward as pending. '||(merged->>'teaching_tips'));
+   rec=jsonb_populate_record(NULL::public.course_guide_days,merged);
+   IF NOT existing THEN
+    INSERT INTO public.course_guide_days(school_id,course_id,guide_id,planner_day_number,__FIELDS__)
+    VALUES(co.school_id,src.course_id,gid,(d->>'number')::integer,__RECORD_FIELDS__) RETURNING id INTO did;
+    INSERT INTO public.course_guide_day_outcomes(school_id,course_id,guide_day_id,outcome_id)
+    SELECT DISTINCT co.school_id,src.course_id,did,o.outcome_id FROM public.course_guide_days g JOIN public.course_guide_day_outcomes o ON o.guide_day_id=g.id
+    WHERE g.guide_id=src.id AND g.planner_day_number BETWEEN (d->>'first')::integer AND (d->>'last')::integer;
+    lengths=CASE WHEN (c->>'minutes')::integer=60 THEN ARRAY[5,10,35,5,5] ELSE ARRAY[10,25,175,20,10] END;t=0;
+    FOR k IN 1..5 LOOP
+     INSERT INTO public.course_guide_day_segments(school_id,course_id,guide_day_id,sequence_number,segment_type,segment_title,planned_minutes,start_minute,end_minute,instructor_actions,student_actions,notes)
+     VALUES(co.school_id,src.course_id,did,k,types[k],labels[k],lengths[k],t,t+lengths[k],
+      CASE WHEN k=5 THEN 'Supervise safe shutdown and cleanup; record unfinished work and next action.' ELSE merged->>keys[k] END,
+      CASE k WHEN 3 THEN (merged->>'guided_practice')||E'\n'||(merged->>'independent_practice') WHEN 5 THEN 'Label and store work, clean safely and record next action.' ELSE merged->>keys[k] END,
+      'Source guide '||src.version_label||'; lessons '||(d->>'first')||'-'||(d->>'last')||'.');t=t+lengths[k];
+    END LOOP;
+    INSERT INTO public.planner_days(school_id,section_id,course_id,guide_day_id,planner_day_number,scheduled_date,title,status)
+    VALUES(co.school_id,sid,src.course_id,did,(d->>'number')::integer,(d->>'date')::date,d->>'title','planned');
+   ELSE
+    SELECT id INTO STRICT did FROM public.course_guide_days WHERE guide_id=gid AND planner_day_number=(d->>'number')::integer;
+    IF EXISTS(SELECT 1 FROM jsonb_each_text(merged) f WHERE (SELECT to_jsonb(g)->>f.key FROM public.course_guide_days g WHERE id=did) IS DISTINCT FROM f.value)
+     OR NOT EXISTS(SELECT 1 FROM public.planner_days WHERE section_id=sid AND guide_day_id=did AND scheduled_date=(d->>'date')::date AND planner_day_number=(d->>'number')::integer AND status='planned') THEN
+     RAISE EXCEPTION 'Existing lesson changed: % day %',code,d->>'number'; END IF;
+   END IF;
+   IF (SELECT sum(planned_minutes) FROM public.course_guide_day_segments WHERE guide_day_id=did)<>(c->>'minutes')::integer
+    OR (SELECT count(*) FROM public.course_guide_day_segments WHERE guide_day_id=did)<>5
+    OR NOT EXISTS(SELECT 1 FROM public.course_guide_day_outcomes WHERE guide_day_id=did) THEN RAISE EXCEPTION 'Timing/outcome failure'; END IF;
+  END LOOP;
+  IF (SELECT count(*) FROM public.planner_days WHERE section_id=sid)<>(c->>'count')::integer
+   OR (SELECT count(*) FROM public.course_guide_days WHERE guide_id=gid)<>(c->>'count')::integer THEN RAISE EXCEPTION 'Lesson count mismatch'; END IF;
+  INSERT INTO public.section_progress(school_id,section_id,current_planner_day_number)
+  VALUES(co.school_id,sid,1) ON CONFLICT(section_id) DO NOTHING;
+ END LOOP;
+END;
+$pccc$;
