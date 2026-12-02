@@ -8,7 +8,7 @@
 
 DO $preflight$
 DECLARE v_ready integer;
-DECLARE v_end date;
+        v_end date;
 BEGIN
   SELECT COUNT(*) INTO v_ready
   FROM public.sections s
