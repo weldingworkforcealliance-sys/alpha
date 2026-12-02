@@ -1,0 +1,230 @@
+{
+  "214": [
+    [
+      3,
+      "Safety and traceability",
+      "Readiness and pipe-track boundaries|Verify prerequisite records with the instructor and distinguish course practice from a qualification test|Readiness checklist and individual practice goal\nPipe handling and work-area setup|Stage a supported pipe sample and identify pinch, rolling, sharp-edge and hot-material hazards|Annotated setup sketch and safety check\nPipe identification and measurement|Record sample ID, outside diameter, wall measurement and length using suitable instruments|Pipe identification and measurement sheet\nDrawing and WPS preparation requirements|Locate the assigned joint detail, bevel, land and root-opening requirements without inventing values|Requirement extraction sheet with revision\nBaseline measurement practice|Measure a second sample and explain differences between nominal and measured values|Two-sample baseline comparison"
+    ],
+    [
+      1,
+      "Layout and measurement",
+      "Datums and reference marks|Select a datum and mark orientation and cut length on an instructor-selected sample|Datum sketch and marked sample\nCircumference layout|Use a wraparound or approved layout tool to establish a square reference around the pipe|Marked reference and squareness check\nCut allowance and material planning|Account for the assigned cut method and finish allowance in a simple cut list|Cut list and allowance explanation\nInstrument repeatability|Repeat measurements at several locations and compare results with a partner|Measurement repeatability log\nLayout checkpoint|Lay out a pipe pair from the approved detail and justify each mark before cutting|Instructor-reviewed layout packet"
+    ],
+    [
+      1,
+      "Cutting and end preparation",
+      "Cutting procedure review|Compare permitted cutting methods and select the instructor-authorized method for the material|Cut plan and equipment checklist\nFirst controlled pipe cut|Make an authorized supervised cut with the work secured and preserve sample identification|Cut sample and observed cut-condition log\nEnd squareness|Check the cut face at several locations and identify correction needed before beveling|End-squareness inspection sheet\nCleaning and edge condition|Prepare a clean joint surface without removing identification or unnecessary base metal|Before-and-after surface inspection\nCut-to-length repeatability|Prepare a second end and compare length, squareness and condition with the first|Paired-end dimensional report"
+    ],
+    [
+      1,
+      "Bevel and land control",
+      "Bevel-angle requirements|Read the controlling bevel requirement and demonstrate the selected angle-check method|Bevel reference and gauge record\nControlled bevel preparation|Prepare a bevel using the approved tool and check it at multiple clock positions|Beveled sample and angle measurements\nLand consistency|Measure and adjust root-face consistency within the assigned joint requirements|Land measurements around the circumference\nPreparation defects|Identify overgrinding, irregular land or damaged edges and propose an approved correction|Marked defect sketch and correction plan\nPipe preparation knowledge check|Explain measurement, safe preparation and WPS requirements using the assigned joint packet|Knowledge-check responses and coached corrections"
+    ],
+    [
+      2,
+      "Root opening and alignment",
+      "Root-opening setup|Set the root opening with approved spacers or fixtures and check several clock positions|Root-opening measurement map\nInternal mismatch checks|Use the available suitable alignment method to identify and record hi-lo|Alignment and mismatch record\nFixture and restraint selection|Choose an instructor-approved fixture and explain support and access limitations|Fixture setup sketch and release check\nFit-up adjustment|Correct one measured alignment problem and recheck the complete joint|Before-and-after fit-up comparison\nFit-up practical checkpoint|Assemble an independently prepared pair to the assigned fit-up requirements|Instructor-reviewed fit-up practical"
+    ],
+    [
+      2,
+      "Tacking discipline",
+      "Tack sequence planning|Draw the intended tack sequence and identify points for remeasurement|Numbered tack plan\nTack setup and instructor release|Verify the assigned process, consumables and procedure before supervised tacking|Setup checklist with release decision\nFirst tack and recheck|Place an authorized tack and compare root opening and alignment before continuing|First-tack measurement record\nBalanced tack progression|Complete the approved tack sequence while checking movement between steps|Tacked joint and sequence log\nTack quality and fit-up stability|Inspect tack condition and demonstrate that the assembly remains within assigned requirements|Tack and final fit-up inspection"
+    ],
+    [
+      2,
+      "Correction and controlled repetition",
+      "Tack discontinuity recognition|Compare instructor-selected tack examples and distinguish hold conditions from acceptable features|Annotated tack comparison\nAuthorized tack correction|Carry out an instructor-approved correction and reinspect the affected joint|Linked correction and reinspection record\nGap drift investigation|Compare pre-tack and post-tack measurements to locate the source of movement|Gap-drift analysis sheet\nRepeatable preparation cycle|Prepare and fit a new sample using the successful prior settings and checkpoints|Second-cycle preparation and fit-up log\nIndependent fit-up challenge|Complete layout through tacking with only required safety and release checks|Independent practical evidence and feedback"
+    ],
+    [
+      4,
+      "Documentation and paired application",
+      "Fit-up log completeness|Audit sample identity, procedure revision, dimensions, settings and review signatures|Completed log audit\nSettings traceability|Connect actual tacking settings to the correct joint ID and procedure|Traceable settings sheet\nHandoff to WLD215|Prepare a labeled fit-up package and state the permitted use and outstanding holds|Signed handoff checklist\nOptional pipe-welding readiness|Review individual readiness and the authorized process with the instructor before any pipe welding|Individual practice release or hold\nOptional pipe practice or preparation retry|Perform only released supervised pipe practice; otherwise repeat the deficient preparation step|Actual practice or retry evidence with settings"
+    ],
+    [
+      1,
+      "Production consistency",
+      "Batch preparation plan|Plan a small set of practice pipe pieces with common datums and inspection points|Batch traveler and cut list\nBatch layout and identification|Mark the practice set while maintaining part and material identification|Identified batch and measurement log\nBatch preparation and inspection|Prepare approved ends and inspect each against the same joint detail|Batch preparation inspection sheet\nBatch fit-up and tacking|Fit and tack approved samples using the demonstrated sequence|Batch fit-up and tack record\nVariation review|Compare the batch results and select one process improvement supported by measurements|Variation summary and improvement target"
+    ],
+    [
+      2,
+      "Integrated practical preparation",
+      "Final task requirements|Review the final pipe preparation and fit-up task and translate requirements into a checklist|Final task plan\nTimed workflow rehearsal|Rehearse a complete safe preparation cycle without skipping inspection points|Rehearsal record and incomplete-work holds\nTargeted skill repair|Repeat the weakest measured skill from the rehearsal and document a specific correction|Linked corrective practice record\nFinal practice fit-up|Build a fresh practice joint and independently check preparation, alignment and tacks|Practice joint and self-inspection\nPortfolio readiness review|Check that logs, correction records and sample IDs support each course outcome|Outcome-to-evidence checklist"
+    ],
+    [
+      2,
+      "Final practical and closeout",
+      "Final preparation and fit-up practical|Perform the instructor-assigned final layout, preparation, fit-up and tacking task within authorized limits|Final joint and observed practical rubric\nFinal inspection and documentation|Present required dimensions, fit-up measurements, settings and the final log packet|Final inspection sheet and documentation rubric\nFocused reassessment|Correct a documented final-task deficiency or demonstrate repeatability on a new sample|Linked reassessment with earlier attempt retained\nCourse evidence conference|Explain the accepted work, unresolved limitations and optional-track next steps|Instructor-reviewed portfolio and next-step plan"
+    ]
+  ],
+  "215": [
+    [
+      2,
+      "Multi-process readiness",
+      "Safety and baseline readiness|Verify prerequisites and identify the limits of current machine and process authorization|Readiness checklist and prior-skill baseline\nWPS and coupon identification|Extract joint, material, position and variable requirements for assigned plate practice|Procedure extraction and coupon ID sheet\nMachine and consumable matching|Match assigned equipment, filler, wire and shielding requirements to the controlling procedure|Setup comparison table\nVisual inspection baseline|Inspect reference coupons and describe visible features without inferring hidden quality|Baseline inspection record\nIndividual process plan|Set measurable GMAW, FCAW and GTAW practice goals from the baseline|Instructor-reviewed rotation plan"
+    ],
+    [
+      2,
+      "GMAW setup and control",
+      "GMAW equipment checks|Verify the authorized machine, wire path, return connection and required shielding|GMAW pre-use checklist\nGMAW procedure variables|Read the assigned starting range and record actual setup variables with units|GMAW settings log\nGMAW baseline bead|Produce an authorized plate bead and compare its profile with the task criteria|Labeled baseline coupon and inspection\nGMAW controlled correction|Change one permitted variable after instructor review and compare the result|Before-and-after GMAW evidence\nGMAW knowledge check|Explain setup, procedure compliance and a correction using the current coupon packet|Knowledge-check responses and corrections"
+    ],
+    [
+      1,
+      "GMAW joint practice",
+      "GMAW joint preparation|Prepare the assigned plate joint and verify fit-up before welding|Joint-preparation checklist\nGMAW first joint pass|Perform the released joint practice and record technique observations|Joint coupon and process log\nGMAW consistency set|Repeat the assigned joint while tracking consistency across samples|Labeled consistency set\nGMAW in-process inspection|Pause at the required hold points and document cleaning and visible discontinuities|In-process inspection sheet\nGMAW performance checkpoint|Complete the assigned GMAW coupon with independent setup and instructor observation|GMAW process rubric and evidence"
+    ],
+    [
+      4,
+      "GMAW refinement and transfer",
+      "GMAW discontinuity diagnosis|Use observed evidence to distinguish likely causes from unverified assumptions|Defect map and possible causes\nGMAW repair plan|Develop an instructor-approved correction sequence before removing weld material|Repair plan and authorization\nGMAW correction trial|Execute the released correction and compare it with the original evidence|Linked repair and inspection record\nGMAW approved position progression|Practice a new assigned position only after readiness release; otherwise consolidate the current one|Position-specific coupon and release record\nGMAW portfolio review|Select representative baseline, improvement and checkpoint evidence|GMAW evidence summary"
+    ],
+    [
+      2,
+      "FCAW preparation",
+      "FCAW wire classification|Identify the actual wire and whether external shielding is required|Wire identification and procedure match\nFCAW machine setup|Verify polarity, consumables and shielding if required for the assigned wire|FCAW setup checklist\nFCAW baseline practice|Produce an authorized baseline coupon and log actual variables|FCAW coupon and settings log\nFCAW slag and inspection holds|Demonstrate approved cleaning between passes and inspect before continuing|Interpass inspection record\nFCAW knowledge check|Explain wire-specific setup, cleaning and defect-control decisions|Knowledge-check responses and corrections"
+    ],
+    [
+      1,
+      "FCAW joint performance",
+      "FCAW joint fit-up|Prepare and verify the assigned plate joint before welding|FCAW fit-up record\nFCAW controlled joint pass|Complete the released practice pass and evaluate visible quality|Joint coupon and inspection\nFCAW multi-pass discipline|Follow the assigned pass plan and required cleaning and inspection holds|Pass sequence and inspection log\nFCAW correction and repeat|Correct one documented technique issue under the approved procedure|Before-and-after FCAW set\nFCAW performance checkpoint|Complete the assigned FCAW task with observed setup and inspection|FCAW process rubric and evidence"
+    ],
+    [
+      2,
+      "GTAW setup and fundamentals",
+      "GTAW equipment and handling|Identify approved torch components and safe handling and setup requirements|GTAW equipment checklist\nGTAW tungsten and filler control|Prepare or select tungsten and filler using the approved equipment procedure|Consumable preparation record\nGTAW shielding and joint cleanliness|Verify the specified shielding arrangement and clean the assigned material|Shielding and cleanliness check\nGTAW baseline control|Perform an authorized bead while recording torch, filler and travel observations|Baseline GTAW coupon\nGTAW one-variable improvement|Adjust one approved technique variable and compare the resulting coupon|Controlled-improvement record"
+    ],
+    [
+      1,
+      "GTAW joint development",
+      "GTAW assigned joint setup|Prepare and fit the specified plate joint under the applicable procedure|GTAW joint and fit-up sheet\nGTAW joint practice|Complete a supervised practice joint while maintaining consumable cleanliness|GTAW joint coupon and log\nGTAW contamination response|Recognize a contamination event and demonstrate the approved stop-and-correct response|Contamination-response record\nGTAW repeatability set|Repeat the assigned task and compare measurable features|Labeled GTAW comparison set\nGTAW knowledge check|Explain preparation, shielding, technique and inspection decisions|Knowledge-check responses and corrections"
+    ],
+    [
+      3,
+      "Process comparison and inspection",
+      "GTAW performance checkpoint|Complete the assigned GTAW task with independent preparation and instructor observation|GTAW process rubric and evidence\nThree-process evidence comparison|Compare GMAW, FCAW and GTAW evidence using process-appropriate criteria|Three-process comparison matrix\nInspection and correction clinic|Reinspect selected coupons and justify a correction using observed evidence|Inspection and corrective-action sheet\nPaired pipe-support handoff|Review the WLD214 fit-up record; perform optional pipe work only with separate readiness release|Handoff and actual authorized-work record\nProcess portfolio audit|Link each process requirement to a coupon, settings log and inspection record|Process evidence index"
+    ],
+    [
+      4,
+      "Integrated task and readiness",
+      "Integrated fabrication task plan|Plan the instructor-assigned plate task and identify process and inspection hold points|Task traveler and process selection rationale\nIntegrated task first operations|Perform the released preparation and welding operations while logging variables|Work-in-progress evidence\nIntegrated task inspection|Inspect the task against the drawing and procedure before further work|Inspection and hold/release record\nIntegrated task correction|Perform the authorized repair or refine repeatability where work conforms|Linked correction or repeatability evidence\nMulti-process knowledge check|Explain process selection, setup, discontinuities and documented corrections|Knowledge-check responses and corrections"
+    ],
+    [
+      1,
+      "Final process evidence",
+      "Final process readiness and practical|Confirm the final-task criteria, then perform the instructor-assigned outstanding process task|Readiness check and observed final performance rubric\nFinal practical continuation|Complete remaining released GMAW, FCAW or GTAW process evidence and preserve all attempt IDs|Completed process evidence set\nFocused process reassessment|Reassess a documented deficiency without replacing or erasing prior results|Linked reassessment record\nPortfolio defense and closeout|Explain all three process packets, limitations and next training goals|Final documentation rubric and instructor conference"
+    ]
+  ],
+  "220": [
+    [
+      1,
+      "Capstone definition",
+      "Capstone scope and readiness|Review the assigned build, equipment authorization and achievable scope|Scope sheet and readiness checklist\nDrawing and revision control|Identify current drawing revision, symbols and required acceptance documents|Controlled drawing register\nDeliverables and acceptance plan|List required components, inspection evidence and completion criteria|Deliverables and acceptance matrix\nWork breakdown|Break the build into layout, cut, fit, tack, weld, inspect and rework operations|Numbered work breakdown\nJob packet setup|Create the traveler, material list, settings log and inspection record structure|Capstone packet index"
+    ],
+    [
+      1,
+      "Planning and material control",
+      "Bill of materials|Identify material quantities, forms and specifications from the assigned drawing|Bill of materials\nMaterial traceability|Match available stock to the assigned requirements and label it|Material receipt and identification record\nLayout datum plan|Choose reference datums and inspection points for the build|Datum and inspection sketch\nCut list and allowances|Prepare a cut list with instructor-approved preparation and finishing allowances|Reviewed cut list\nSequence and hold points|Set the fabrication sequence and required instructor releases|Approved fabrication traveler"
+    ],
+    [
+      4,
+      "Layout and procedure discipline",
+      "Print interpretation checks|Explain critical dimensions and welding symbols on the assigned build|Annotated drawing and questions resolved\nWPS assignment|Match each planned weld to the instructor-provided procedure|Weld-to-procedure register\nFirst component layout|Lay out the first component from the controlled drawing|Marked component and layout checks\nLayout verification|Independently verify critical dimensions before releasing material for cutting|Layout inspection record\nRemaining component layout|Apply the verified datum approach to remaining assigned components|Identified component layout set"
+    ],
+    [
+      2,
+      "Cut and prepare",
+      "Cutting readiness release|Confirm the equipment-specific cutting plan and safe setup before processing parts|Cutting authorization and checklist\nFirst component cutting|Produce the first component under the approved cutting procedure|First cut component and actual dimensions\nEdge and joint preparation|Prepare assigned edges and joints to the drawing and procedure|Preparation measurements and condition report\nRepeat component production|Cut and prepare remaining authorized components while retaining identification|Component production log\nPlanning knowledge check|Explain drawing, WPS, sequencing and traceability decisions for the build|Knowledge-check responses and corrections"
+    ],
+    [
+      2,
+      "Fit-up and fixtures",
+      "Fixture planning|Plan support, restraint and access for safe assembly and inspection|Fixture sketch and review\nFirst subassembly fit-up|Fit the first subassembly to its reference datums|Fit-up measurements\nAlignment and tolerance checks|Check critical dimensions, squareness and alignment before tacking|Dimensional inspection sheet\nTack strategy|Plan an approved tack sequence and remeasurement points|Tack sequence and hold-point plan\nTacked subassembly inspection|Execute released tacking and verify the subassembly after cooling as directed|Tacked subassembly and recheck record"
+    ],
+    [
+      4,
+      "Weld sequencing",
+      "Weld sequence review|Confirm sequence, accessibility and distortion-control steps for the assigned joints|Approved weld sequence\nInitial weld operations|Perform the first released weld operations using the assigned WPS|Weld log and identified work\nIn-process dimensional hold|Measure the build at the planned inspection stop and identify drift|In-process dimensional report\nSequence adjustment review|Propose a procedure-compliant sequence adjustment supported by observed evidence|Reviewed adjustment and rationale\nSubassembly weld completion|Complete released welds and document unfinished or held operations|Subassembly traveler update"
+    ],
+    [
+      2,
+      "Assembly and distortion control",
+      "Second assembly setup|Prepare the next assembly operation using verified datum references|Assembly setup record\nFit and tack remaining parts|Fit and tack the remaining released components|Assembly fit-up and tack evidence\nDistortion monitoring|Compare current measurements with the baseline and assigned tolerances|Distortion comparison sheet\nControlled correction|Use only the instructor-approved correction method or hold the work for review|Correction authorization and results\nAssembly checkpoint|Present the assembled work for dimensional and visible-weld review|Assembly checkpoint rubric"
+    ],
+    [
+      3,
+      "Inspection and rework coordination",
+      "Inspection handoff to WLD250|Transfer identified build records and relevant coupons for inspection|Inspection handoff packet\nNonconformance record|Record observed discrepancies against explicit acceptance requirements|Nonconformance report\nRework proposal|Plan the correction, reinspection method and evidence needed for release|Rework plan and instructor authorization\nReleased rework operations|Carry out the approved rework without removing original evidence|Rework operation log\nFabrication knowledge check|Explain process control, inspection and traceability from the current build|Knowledge-check responses and corrections"
+    ],
+    [
+      3,
+      "Completion and packet control",
+      "Reinspection coordination|Obtain reinspection of corrected features and record the actual disposition|Linked reinspection record\nRemaining-work plan|Identify incomplete fabrication and documentation tasks without assuming acceptance|Punch list and priorities\nFinal released fabrication|Complete remaining authorized work from the punch list|Completed operation records\nPacket consistency audit|Match material IDs, weld IDs, procedure revisions and measurements across records|Traceability audit\nBuild checkpoint conference|Present current completion status, evidence gaps and release limitations|Instructor-reviewed completion plan"
+    ],
+    [
+      2,
+      "Final build preparation",
+      "Final dimensional survey|Measure all drawing-defined critical features using the approved methods|Final dimensional report\nFinal weld and finish review|Review visible weld and finish conditions against the task requirements|Final-condition inspection request\nFocused fabrication retry|Correct a documented shortfall or demonstrate a justified repeatability task|Linked retry evidence\nFinal packet assembly|Assemble current drawings, logs, inspection results and correction history|Complete indexed job packet\nPresentation rehearsal|Explain the build sequence and defend one quality decision using evidence|Evidence-based presentation notes"
+    ],
+    [
+      3,
+      "Capstone assessment and closeout",
+      "Final build presentation|Present the completed build and distinguish completed, accepted and held features|Observed capstone build rubric\nDocumentation assessment|Demonstrate traceability from drawing requirement to actual result|Documentation packet rubric\nFinal corrective-action window|Resolve an instructor-identified deficiency within available authorization|Correction and reinspection record\nFinal handoff|Transfer the build and evidence with explicit release scope and unresolved holds|Final handoff record\nCapstone reflection and archive|Identify a measurable improvement and archive the complete evidence packet|Final conference and archive index"
+    ]
+  ],
+  "250": [
+    [
+      1,
+      "Inspection foundations",
+      "Inspection readiness and boundaries|Verify prerequisite and equipment readiness and distinguish classroom assessment from qualification|Readiness and scope checklist\nAcceptance reference control|Identify the governing task document and revision before judging a weld|Acceptance-reference register\nCoupon and build traceability|Assign traceable IDs and connect inspection records to WLD220 work|Specimen and build traceability map\nVisual inspection method|Demonstrate the instructor-approved visual inspection sequence on reference samples|Baseline visual inspection checklist\nObservation versus inference|Separate measured observations from possible causes and unsupported conclusions|Observation and inference comparison"
+    ],
+    [
+      1,
+      "Measurement and visual practice",
+      "Instrument selection|Choose appropriate available gauges and verify usable condition|Instrument selection record\nWeld size measurement|Measure assigned visible weld characteristics using the approved method|Measurement sheet with units\nSurface discontinuity recognition|Describe instructor-selected surface features using consistent terminology|Annotated discontinuity examples\nLocations and reporting|Record indication location and extent so another inspector can find it|Marked specimen and inspection sketch\nVisual repeatability checkpoint|Repeat an inspection and compare observations without forcing agreement|Repeatability comparison and resolution notes"
+    ],
+    [
+      3,
+      "Disposition and reporting",
+      "Criteria-based evaluation|Compare observed features with the assigned acceptance requirements|Requirement-result comparison\nNonconformance writing|Write a factual report linking the discrepancy to a criterion|Nonconformance report\nCause analysis|Develop plausible causes and identify what additional evidence is needed|Cause-and-evidence worksheet\nCorrective-action planning|Propose a reviewed correction and a measurable reinspection plan|Corrective-action plan\nVisual inspection practical|Independently inspect an assigned sample and communicate its disposition|Visual practical rubric and report"
+    ],
+    [
+      4,
+      "Destructive-test planning",
+      "Test selection and limits|Match available program tests to the question being investigated and state limitations|Test selection rationale\nSpecimen layout and orientation|Mark extraction locations and orientation under the approved test plan|Specimen map\nPreparation and traceability controls|Plan cutting, preparation and identification without losing sample origin|Specimen preparation traveler\nEquipment and guarding review|Review the approved SOP, guarding, trained-operator limits and stop conditions|Instructor-verified test readiness checklist\nInspection knowledge check|Explain criteria, discontinuities, traceability and test limitations|Knowledge-check responses and corrections"
+    ],
+    [
+      2,
+      "Bend testing where applicable",
+      "Bend-test procedure review|Review the program-approved test method and applicability without inventing dimensions|Bend-test plan and reference\nBend-specimen preparation|Prepare or inspect the assigned specimen using approved equipment and procedure|Specimen preparation record\nBend-test setup observation|Verify the authorized operator's fixture and guarding checks before testing|Observed setup checklist\nSupervised bend-test session|Conduct or observe the released test under the qualified instructor and approved SOP|Actual bend-test record\nBend-result interpretation|Record observed features and compare results with the assigned criteria|Bend result and limitation report"
+    ],
+    [
+      2,
+      "Fillet-break testing where used",
+      "Fillet-break test plan|Identify the assigned method, specimen and acceptance reference|Fillet-break test plan\nFillet specimen preparation|Prepare and identify an approved specimen with traceability to the original weld|Fillet specimen traveler\nFillet-break readiness|Verify controlled access, guarding and authorized-operator requirements|Fillet-break readiness record\nSupervised fillet-break session|Conduct or observe the released test using the program-approved procedure|Actual fillet-break record\nFracture-surface interpretation|Describe exposed features and evaluate only against applicable criteria|Fillet-break interpretation report"
+    ],
+    [
+      2,
+      "Macro examination where used",
+      "Macro examination purpose|Explain what a prepared cross section can and cannot show|Macro examination purpose and limits sheet\nSection selection and identification|Select an instructor-approved examination location and preserve orientation|Cross-section location map\nMechanical preparation review|Prepare or observe sample preparation under the approved equipment procedure|Preparation and identification record\nInstructor-controlled etching observation|Observe only the approved chemical SOP with trained personnel, SDS and institutional controls; use prepared samples if unavailable|SOP-reference or prepared-sample observation record\nMacro feature interpretation|Describe the prepared section and compare it with the assigned criteria|Annotated macro examination report"
+    ],
+    [
+      3,
+      "Comparing evidence",
+      "Cross-method comparison|Compare visual, bend, fillet-break and macro evidence without treating methods as interchangeable|Test-method comparison matrix\nCause and corrective-action review|Use test evidence to refine a proposed cause and correction|Evidence-supported correction plan\nRetest planning|Specify what must be repeated and what constitutes new evidence|Approved retest plan\nControlled retest session|Conduct or observe only the released retest and preserve the original result|Linked retest record\nTesting knowledge check|Explain test safety, limitations, interpretation and traceability|Knowledge-check responses and corrections"
+    ],
+    [
+      1,
+      "Capstone inspection support",
+      "WLD220 inspection handoff|Receive identified build records and confirm criteria and requested inspection scope|Handoff and scope check\nCapstone dimensional inspection|Inspect the assigned dimensions and visible features using the approved methods|Capstone inspection report\nCapstone nonconformance review|Communicate measured discrepancies and required reinspection evidence|Capstone nonconformance record\nRework reinspection|Reinspect corrected features and document the actual disposition|Linked capstone reinspection\nInspection evidence conference|Explain acceptance decisions and unresolved limitations to the fabricator and instructor|Inspection conference record"
+    ],
+    [
+      3,
+      "Final testing packet",
+      "Evidence completeness audit|Check each required method and document any not-applicable or unavailable method explicitly|Method coverage and evidence checklist\nReport quality review|Correct missing units, references, sample IDs or unsupported claims|Reviewed inspection and test reports\nCorrective-action effectiveness|Compare original and revised results to assess whether the correction worked|Effectiveness review\nFinal practical rehearsal|Complete a practice inspection and testing-report task under assigned conditions|Rehearsal rubric and improvement plan\nFinal readiness review|Confirm safe test access, specimen availability and final evidence requirements|Instructor final readiness release"
+    ],
+    [
+      2,
+      "Final assessment and closeout",
+      "Final inspection practical|Independently inspect the assigned sample and report against the stated criteria|Final inspection practical rubric\nFinal testing practical|Conduct or observe the authorized required test and document actual results|Final test practical rubric\nFinal report assessment|Present an accurate report with traceability, interpretation and corrective actions|Final report and correction rubric\nFocused reassessment|Resolve a documented skill or reporting deficiency while retaining prior attempts|Linked reassessment evidence\nEvidence defense and closeout|Explain methods used, limitations, unresolved holds and next training needs|Final evidence conference and archive index"
+    ]
+  ]
+}
