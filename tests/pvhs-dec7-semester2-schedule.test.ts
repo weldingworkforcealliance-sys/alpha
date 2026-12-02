@@ -62,6 +62,8 @@ describe('PVHS December 7, 2026 block-2 schedule', () => {
     expect(level2).not.toMatch(/\bINSERT INTO public\.planner_days\b/i);
     expect(level2).not.toMatch(/\bINSERT INTO public\.course_guide_days\b/i);
     expect(level2).not.toMatch(/\bINSERT INTO public\.gradebook_revisions\b/i);
+    expect(level2).not.toMatch(/\b(INSERT|UPDATE|DELETE)\s+(?:INTO\s+|FROM\s+)?public\.attendance_records\b/i);
+    expect(level2).not.toMatch(/\b(INSERT|UPDATE|DELETE)\s+(?:INTO\s+|FROM\s+)?public\.gradebook_attempts\b/i);
   });
 
   it('flags exams and early dismissal for instructor verification rather than treating them as closures', () => {
