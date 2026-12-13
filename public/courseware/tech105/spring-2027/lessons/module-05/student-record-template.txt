@@ -1,0 +1,53 @@
+TECH 105 / MODULE 5 / STRUCTURAL TAKEOFF
+Name:
+Date:
+Class/section:
+This file is a working record, not an LTG submission receipt.
+
+1. DRAWING REGISTER
+Sheet ID | Revision | Units | Purpose | Controlling notes
+
+2. FLOOR PLAN
+Given dimensions:
+Net area calculation:
+Joist spacing, spaces and member-line count:
+Theoretical joist and rim reference totals:
+Why these are not finished cuts:
+
+3. ROOF
+Half-run and rise:
+Pitch per 12 run:
+Theoretical slope length:
+Angle above horizontal:
+Angle to vertical:
+Total sloping surface area:
+Rafter-pair count and reference length total:
+Missing information for finished cuts:
+
+4. STAIRS
+Total rise / equal rise / riser count:
+Going count and actual footprint run:
+Nosing-span endpoints, changes and length:
+Idealized full-pitch reference endpoints, changes and length:
+Landing-corner diagonal and why it is a different line:
+Pitch angle:
+Missing information for finished stringer cuts:
+
+5. PANEL TAKEOFF
+Stock | Net area | 10% allowance area | Sheet area | Raw sheet count | Rounded count | Fictional price | Line subtotal
+
+Floor:
+Roof:
+Panel subtotal:
+What the subtotal excludes:
+Why an area count is not a verified cutting layout:
+
+6. EVIDENCE
+Attach a digital markup or list sheet/feature/coordinate references for every derived result.
+Use given dimensions, not a screen ruler.
+
+7. PREPARATION SEQUENCE AND CLARIFICATION REQUESTS
+Sequence:
+Clarification 1:
+Clarification 2:
+Clarification 3:

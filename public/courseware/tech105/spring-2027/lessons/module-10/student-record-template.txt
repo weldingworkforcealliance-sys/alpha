@@ -1,0 +1,59 @@
+TECH 105 — MODULE 10 HVAC TAKEOFF RECORD
+Created December 13, 2026
+Formative study/studio record only. This is not an LTG submission or a new graded project.
+
+Learner:
+Date:
+Drawing set and current revisions:
+
+A. PLANS AND SYSTEM ROUTES (plans)
+Sheet / detail / revision:
+Units and dimension references:
+Supply route and destinations:
+Return route and source:
+Design-intent versus fabrication/installation status:
+Missing or conflicting source information:
+
+B. EQUIPMENT AND SCHEDULES (schedule)
+Unique equipment / terminal tags:
+Type, quantity and relevant supplied schedule values:
+Plan-to-schedule cross-reference:
+Components seen in more than one view but counted once:
+Items or performance requirements not established by the schedule:
+
+C. DUCT GEOMETRY (geometry)
+Duct mark / shape / straight length:
+Given section dimensions and converted units:
+Cross-sectional area formula and result:
+Airspace volume formula and result:
+Open-ended lateral surface area formula and result:
+Supplied external insulation thickness, where requested:
+Outer-wrap dimensions / area and exclusions:
+
+D. MATERIAL TAKEOFF (takeoff)
+Straight duct sections by mark, shape, size and length:
+Fittings counted separately:
+Equipment and terminal quantities:
+Bare straight-duct surface subtotal:
+Supplied reserve/allowance basis:
+Area-equivalent sheet count and why it is not a verified cutting plan:
+Excluded seams, joints, end caps, fittings or other material:
+
+E. COORDINATION CHECK (coordination)
+Plan overlap location / sheet reference:
+Duct vertical envelope:
+Obstruction vertical envelope:
+Bare-duct intersection or separation:
+Effect of the supplied insulation thickness:
+Equipment service requirement versus available space:
+Conflict / missing clearance information / decision held:
+
+F. REVIEW AND DOCUMENTATION (review)
+Original error and correction:
+Units, rounding and independent arithmetic checks:
+Annotated drawing filename OR accessible feature/coordinate table:
+Clarification request with sheet/detail references:
+Applicable released information still needed:
+Assigned classroom submission location, when available:
+
+This record contains typed preparation notes only. Attach drawings separately through the assigned workflow. A local save or download is not a submission receipt. The supplied classroom dimensions and clearances do not establish HVAC capacity, code compliance, material procurement or fabrication release.

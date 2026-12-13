@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "releaseId": "tech105-spring-2027",
+  "status": "inactive_staging_preparation",
+  "course": {
+    "workingCode": "TECH 105",
+    "title": "Reading Blueprints, Drawings, and Plans",
+    "officialCourseCode": null,
+    "section": null,
+    "institutionalCourseId": null,
+    "ltgCourseId": null,
+    "creditsFromSource": 3,
+    "individualPassingGradePercent": null
+  },
+  "term": {
+    "name": "Spring 2027",
+    "start": "2027-01-27",
+    "end": "2027-05-11",
+    "timezone": "America/New_York",
+    "activeCourseWeeks": 14,
+    "instructionalBlocks": 13,
+    "finalCourseWeek": 14,
+    "retainedInstructionalModules": 14
+  },
+  "meetings": {
+    "days": null,
+    "startTime": null,
+    "endTime": null,
+    "frequencyPerWeek": null,
+    "weeklyClockMinutes": null,
+    "deliveryPattern": null
+  },
+  "grading": {
+    "status": "user_approved_release_weights",
+    "scale": "weighted_percentages",
+    "sourceTotalPercent": 100,
+    "approvedTotalPercent": 100,
+    "categories": [
+      {
+        "id": "exam-01",
+        "name": "Exam 1",
+        "approvedWeightPercent": 10,
+        "module": 3,
+        "ltgAssessmentId": null,
+        "gradebookCategoryId": null,
+        "scheduledAt": null,
+        "dueAt": null
+      },
+      {
+        "id": "exam-02",
+        "name": "Exam 2",
+        "approvedWeightPercent": 10,
+        "module": 6,
+        "ltgAssessmentId": null,
+        "gradebookCategoryId": null,
+        "scheduledAt": null,
+        "dueAt": null
+      },
+      {
+        "id": "midterm",
+        "name": "Midterm Integrated Print Challenge",
+        "approvedWeightPercent": 10,
+        "module": 8,
+        "ltgAssessmentId": null,
+        "gradebookCategoryId": null,
+        "scheduledAt": null,
+        "dueAt": null
+      },
+      {
+        "id": "project-01",
+        "name": "Project Challenge 1",
+        "approvedWeightPercent": 10,
+        "module": 4,
+        "ltgAssessmentId": null,
+        "gradebookCategoryId": null,
+        "scheduledAt": null,
+        "dueAt": null
+      },
+      {
+        "id": "project-02",
+        "name": "Project Challenge 2",
+        "approvedWeightPercent": 10,
+        "module": 9,
+        "ltgAssessmentId": null,
+        "gradebookCategoryId": null,
+        "scheduledAt": null,
+        "dueAt": null
+      },
+      {
+        "id": "project-03",
+        "name": "Project Challenge 3",
+        "approvedWeightPercent": 10,
+        "module": 14,
+        "ltgAssessmentId": null,
+        "gradebookCategoryId": null,
+        "scheduledAt": null,
+        "dueAt": null
+      },
+      {
+        "id": "lab-01",
+        "name": "Lab Assessment 1",
+        "approvedWeightPercent": 10,
+        "module": 7,
+        "ltgAssessmentId": null,
+        "gradebookCategoryId": null,
+        "scheduledAt": null,
+        "dueAt": null
+      },
+      {
+        "id": "lab-02",
+        "name": "Lab Assessment 2",
+        "approvedWeightPercent": 10,
+        "module": 12,
+        "ltgAssessmentId": null,
+        "gradebookCategoryId": null,
+        "scheduledAt": null,
+        "dueAt": null
+      },
+      {
+        "id": "final-exam",
+        "name": "Final Plan & Print Challenge",
+        "approvedWeightPercent": 20,
+        "module": null,
+        "ltgAssessmentId": null,
+        "gradebookCategoryId": null,
+        "scheduledAt": null,
+        "dueAt": null
+      }
+    ],
+    "formativePracticeAddsCourseWeight": false,
+    "finalDomainCohortCriterion": "70% of students attain at least 74% in each final domain; this is not an individual course passing grade."
+  },
+  "practiceSlugs": [
+    "tech105_bp_architectural_scale_spring2027_v2",
+    "tech105_bp_dimension_arithmetic_spring2027_v2",
+    "tech105_bp_engineering_scale_spring2027_v2",
+    "tech105_bp_fraction_decimal_spring2027_v2",
+    "tech105_bp_imperial_units_spring2027_v2",
+    "tech105_bp_measurement_spring2027_v2",
+    "tech105_bp_metric_conversion_spring2027_v2",
+    "tech105_bp_ratio_spring2027_v2",
+    "tech105_bp_scale_decisions_spring2027_v2",
+    "tech105_bp_viewer_spring2027_v2",
+    "tech105_bp_m02_spring2027_v2",
+    "tech105_bp_m04_spring2027_v2",
+    "tech105_bp_m05_spring2027_v2",
+    "tech105_bp_m06_spring2027_v2",
+    "tech105_bp_m07_spring2027_v2",
+    "tech105_bp_m08_spring2027_v2",
+    "tech105_bp_m09_spring2027_v2",
+    "tech105_bp_m10_spring2027_v2",
+    "tech105_bp_m11_spring2027_v2",
+    "tech105_bp_m12_spring2027_v2",
+    "tech105_bp_m13_spring2027_v2",
+    "tech105_bp_m14_spring2027_v2",
+    "tech105_bp_math_f_spring2027_v2"
+  ],
+  "planningFile": "See the private course release planning folder for source history and detailed minute allocation.",
+  "nativeDelivery": {
+    "lessonUnits": 14,
+    "practiceSets": 23,
+    "autoScoredPracticeQuestions": 344,
+    "instructorReviewedPracticeQuestions": 32,
+    "gradedInstruments": 9,
+    "gradedQuestions": 126,
+    "rubricCriteria": 506,
+    "guideBlocks": 14,
+    "guideSegments": 34,
+    "guideResources": 76,
+    "practiceRoute": "/join/[code]",
+    "gradedStudentRoute": "/tech105/join",
+    "instructorRoute": "/classroom/tech105"
+  }
+}

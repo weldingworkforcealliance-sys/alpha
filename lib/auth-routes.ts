@@ -5,9 +5,10 @@ const PUBLIC_EXACT_ROUTES = new Set([
   '/reset-password',
   '/training/login',
   '/demo',
+  '/tech105/join',
 ]);
 
-const PUBLIC_ROUTE_PREFIXES = ['/join/', '/job/', '/demo/'];
+const PUBLIC_ROUTE_PREFIXES = ['/join/', '/job/', '/demo/', '/tech105/join/', '/courseware/tech105/spring-2027/'];
 const INTERNAL_ORIGIN = 'https://ltg.invalid';
 const CONTROL_CHARACTERS = /[\u0000-\u001f\u007f]/;
 

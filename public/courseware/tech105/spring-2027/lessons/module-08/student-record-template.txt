@@ -1,0 +1,52 @@
+TECH 105 — MODULE 8 MIDTERM READINESS RECORD
+Created December 13, 2026
+Formative preparation only. This is not the separate midterm response or an LTG submission.
+
+Learner:
+Date:
+Review mini-cases or earlier drawing sheets used:
+
+A. DOCUMENTS, SCALES AND UNITS (documents)
+Sheet / detail / mini-case:
+Required revision:
+Revision in hand:
+Units and stated scale conditions:
+Missing or conflicting source information:
+Clarification / affected decision held:
+
+B. VIEWS, SECTIONS AND TOLERANCE (views)
+Feature or joint reference:
+Views / section / symbol convention:
+What is visible, hidden, sectioned or specified:
+Marked drawing filename OR accessible feature/coordinate table:
+
+C. GEOMETRY AND GRADE (geometry)
+Problem reference:
+Given values and units:
+Formula / relationship:
+Substitution:
+Unrounded result:
+Reported result, units and reference direction:
+Tolerance / endpoint / planar-model assumptions, where relevant:
+
+D. TRADE QUANTITIES AND WELDS (quantities)
+Part marks, material and separate stock types:
+Per-assembly and batch quantities:
+Net parts versus trim / kerf / retained offcut:
+Weld joints, sides, individual lengths and segment counts:
+What is excluded or still requires clarification:
+
+E. CORRECTIONS AND INDEPENDENT CHECKS (corrections)
+Original error:
+Corrected method and reason:
+Earlier module revisited:
+Evidence demonstrating the correction:
+Remaining question:
+
+F. REVIEW AND EVIDENCE PLAN (plan)
+Independent midterm instructions and drawing register checked:
+Required calculations and drawing evidence to prepare:
+Files that must be attached separately:
+Assigned classroom submission location, when available:
+
+This record contains typed preparation notes only. A local save or download is not a submission receipt and does not award a midterm score. Use the separate midterm instrument for its independent drawing set and response requirements.

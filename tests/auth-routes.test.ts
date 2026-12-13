@@ -5,6 +5,11 @@ describe('server route protection', () => {
   it('keeps only intentional entry routes public', () => {
     expect(isPublicRoute('/login')).toBe(true);
     expect(isPublicRoute('/join/ABC123')).toBe(true);
+    expect(isPublicRoute('/tech105/join')).toBe(true);
+    expect(isPublicRoute('/tech105/join/ABC123')).toBe(true);
+    expect(isPublicRoute('/courseware/tech105/spring-2027/lessons/module-01/index.html')).toBe(true);
+    expect(isPublicRoute('/classroom/tech105')).toBe(false);
+    expect(isPublicRoute('/tech105/join-admin')).toBe(false);
     expect(isPublicRoute('/job/ABC123')).toBe(true);
     expect(isPublicRoute('/demo')).toBe(true);
     expect(isPublicRoute('/demo/programs')).toBe(true);

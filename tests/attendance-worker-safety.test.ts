@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 const worker = readFileSync(
   join(process.cwd(), 'supabase/functions/send-attendance-reports/index.ts'),
   'utf8'
-);
+).replace(/\r\n/g, '\n');
 
 describe('attendance report worker safety', () => {
   it('keeps privileged execution behind the cron secret check', () => {

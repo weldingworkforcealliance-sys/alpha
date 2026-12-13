@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 840" role="img" aria-labelledby="title desc">
+<title id="title">Through-hole block: third-angle views and section A–A</title>
+<desc id="desc">An 80 mm wide, 60 mm deep, 40 mm high rectangular block has a vertical diameter 20 mm through-hole centered 40 mm from the left side and 30 mm from the front face. Top view sits above front; right-side view sits to the right. The top view shows a circle. Front and right views each show two hidden vertical hole edges. A horizontal cutting plane through the top-view circle center, viewed from the front toward the back, produces section A–A: two hatched material regions separated by a 20 mm wide unhatched void through the entire height. All dimensions in millimeters. Not to scale; written dimensions control.</desc>
+<defs>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#567" stroke-width="1.3"/></pattern>
+<marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10Z" fill="#1d2939"/></marker>
+<marker id="cutArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10Z" fill="#7d388b"/></marker>
+<style>text{font-family:Arial,sans-serif;fill:#182a38;font-size:18px}.label{font-weight:700;font-size:23px}.small{font-size:16px}.visible{fill:none;stroke:#172a38;stroke-width:3}.hidden{stroke:#146d93;stroke-width:2.5;stroke-dasharray:10 6}.center{stroke:#9b5a18;stroke-width:1.5;stroke-dasharray:18 5 3 5}.dim{stroke:#425466;stroke-width:1;fill:none}.cut{stroke:#7d388b;stroke-width:3;stroke-dasharray:22 6 4 6;fill:none}</style>
+</defs>
+<rect width="1100" height="840" fill="#fff"/>
+<text x="40" y="42" class="label">TECH105-M02-SUP-01 · THROUGH-HOLE BLOCK · REV A</text>
+<text x="40" y="73">Third-angle view placement · All dimensions mm · NTS — DO NOT SCALE</text>
+<text x="110" y="118" class="label">TOP</text>
+<text x="580" y="118" class="label">SECTION A–A · looking from front</text>
+<!-- Top: width x depth -->
+<rect class="visible" x="110" y="170" width="320" height="240"/>
+<circle class="visible" cx="270" cy="290" r="40"/>
+<path class="center" d="M270 150V430 M210 290H330"/>
+<path class="cut" d="M80 290H460"/>
+<path d="M80 290V232" stroke="#7d388b" stroke-width="3" marker-end="url(#cutArrow)"/>
+<path d="M460 290V232" stroke="#7d388b" stroke-width="3" marker-end="url(#cutArrow)"/>
+<text x="66" y="220">A</text><text x="447" y="220">A</text>
+<text x="235" y="439" class="small">FRONT FACE</text>
+<path class="dim" d="M110 170V139 M430 170V139"/>
+<path class="dim" d="M110 145H430" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="257" y="137">80</text>
+<path class="dim" d="M430 170H511 M430 410H511"/>
+<path class="dim" d="M500 170V410" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="515" y="300">60</text>
+<path class="dim" d="M110 410V467 M270 410V467"/>
+<path class="dim" d="M110 458H270" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="175" y="451">40</text>
+<path class="dim" d="M430 290H555 M430 410H555"/>
+<path class="dim" d="M548 290V410" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="558" y="360">30</text>
+<path d="M298 262L365 202" class="dim"/><text x="311" y="195" class="small">Ø20 THRU</text>
+<!-- Section: removed front half, viewing toward back -->
+<rect x="580" y="170" width="120" height="160" fill="url(#hatch)" stroke="#172a38" stroke-width="3"/>
+<rect x="780" y="170" width="120" height="160" fill="url(#hatch)" stroke="#172a38" stroke-width="3"/>
+<path class="center" d="M740 150V350"/>
+<path class="dim" d="M700 330V369 M780 330V369"/>
+<path class="dim" d="M700 360H780" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="728" y="384">20</text>
+<text x="592" y="411" class="small">Hatch = cut material. Blank gap = hole.</text>
+<text x="592" y="436" class="small">The hole passes through the full 40 mm height.</text>
+<!-- Front -->
+<text x="110" y="493" class="label">FRONT</text>
+<rect class="visible" x="110" y="520" width="320" height="160"/>
+<path class="hidden" d="M230 520V680 M310 520V680"/>
+<path class="center" d="M270 500V700"/>
+<path class="dim" d="M110 520H63 M110 680H63"/>
+<path class="dim" d="M70 520V680" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="36" y="609">40</text>
+<text x="115" y="720" class="small">Hidden edges of the vertical bore</text>
+<!-- Right -->
+<text x="580" y="493" class="label">RIGHT SIDE</text>
+<rect class="visible" x="580" y="520" width="240" height="160"/>
+<path class="hidden" d="M660 520V680 M740 520V680"/>
+<path class="center" d="M700 500V700"/>
+<text x="582" y="720" class="small">Front edge at left; depth extends right</text>
+<path class="visible" d="M45 765H95"/><text x="108" y="772" class="small">Visible edge</text>
+<path class="hidden" d="M270 765H320"/><text x="333" y="772" class="small">Hidden edge</text>
+<path class="center" d="M495 765H550"/><text x="565" y="772" class="small">Centerline</text>
+<path class="cut" d="M735 765H800"/><text x="815" y="772" class="small">Cutting plane</text>
+<text x="45" y="815" class="small">Training geometry only. Hole nominal Ø20.0 ±0.2; dimensions without tolerance are nominal lesson data.</text>
+</svg>

@@ -1,0 +1,203 @@
+TECH 105 — MODULE 7
+FABRICATION READINESS RECORD — FORMATIVE PREPARATION
+
+Name: ____________________________  Date: ____________________________
+Section / instructor: _______________________________________________
+
+Purpose: Record your drawing interpretations and calculations for feedback.
+This is ungraded preparation. It is not the separate Lab Assessment 1,
+not an LMS submission receipt, and not fabrication authorization.
+
+Use the supplied model and original teaching drawings. Show the formula,
+substitution, units and result. Keep full precision until the final answer.
+Use 2 decimals for lengths/angles/percent unless instructed otherwise;
+use 4 decimals for idealized area/volume/mass and bend results when needed.
+Use whole numbers for part and stock counts.
+
+1. DRAWING REGISTER AND REQUIREMENTS
+
+Drawing / model identifier: __________________________________________
+Current revision: _______________  Units: _____________________________
+Superseded value and current value affected by revision:
+_____________________________________________________________________
+Supplied material designation: _______________________________________
+Supplied net length/width tolerance: _________________________________
+Order quantity (assemblies): _________________________________________
+
+Record the source drawing/detail for each important requirement:
+_____________________________________________________________________
+_____________________________________________________________________
+
+2. BILL OF MATERIALS AND NET CUT LIST
+
+P1 description: ______________________________________________________
+Net length: __________  Net width: __________  Thickness: _____________
+Quantity per assembly: __________  Batch quantity: ____________________
+Matching stock length × width × thickness: ___________________________
+
+P2 description: ______________________________________________________
+Net length: __________  Net height: __________ Thickness: _____________
+Quantity per assembly: __________  Batch quantity: ____________________
+Matching stock length × width × thickness: ___________________________
+
+Total released parts: __________  Total net part length: ______________
+Explain why the two stock widths stay on separate cut-list lines:
+_____________________________________________________________________
+
+3. STOCK PLAN, LOSSES AND RETAINED OFFCUTS
+
+Gross bar length: __________  Inclusive leading trim/bar: _____________
+Kerf per released part: __________  Net part length: __________________
+State what the inclusive trim allowance includes:
+_____________________________________________________________________
+
+Parts per bar — formula and work:
+_____________________________________________________________________
+_____________________________________________________________________
+
+P1 bars required: __________  P2 bars required: _______________________
+Total bars: __________________________________________________________
+
+PER-BAR STOCK BALANCE (all lengths in the same unit)
+Gross = net parts + part-release kerfs + inclusive trim + remainder
+__________ = __________ + __________ + __________ + __________________
+
+BATCH STOCK BALANCE
+Gross = net parts + part-release kerfs + inclusive trim + remainder
+__________ = __________ + __________ + __________ + __________________
+
+Net length utilization — formula and result:
+_____________________________________________________________________
+
+Retained offcut quantity and size for each stock width:
+_____________________________________________________________________
+_____________________________________________________________________
+Explain the difference between retained offcut and cutting loss:
+_____________________________________________________________________
+_____________________________________________________________________
+
+4. WELD REQUIREMENT AND LENGTH RECORD
+
+Assembly joint ID: __________  Specified fillet leg size: ______________
+Arrow side / drawing reference: ______________________________________
+Other side / drawing reference: ______________________________________
+Specified length on each side: _______________________________________
+Are end returns called for? Cite the supplied note:
+_____________________________________________________________________
+
+Total bead length per assembly — work:
+_____________________________________________________________________
+Total bead length for the order — work:
+_____________________________________________________________________
+
+SEPARATE INTERMITTENT TEACHING DETAIL (not added to the order)
+Segment locations: ___________________________________________________
+Segment length: __________  Center-to-center pitch: ___________________
+Clear gap: __________  Explicit segment count: _______________________
+Total deposited length on the stated side — work:
+_____________________________________________________________________
+Why does the count come from the explicit layout here?
+_____________________________________________________________________
+
+Explain the distinction between included preparation angle, root
+opening and root face. What does a preparation sketch alone leave open?
+_____________________________________________________________________
+_____________________________________________________________________
+
+5. IDEALIZED WELD METAL AND FILLER ESTIMATE
+
+List the supplied cross-section, density and efficiency assumptions:
+_____________________________________________________________________
+_____________________________________________________________________
+
+Fillet leg a: __________  Area A = 1/2 × a² — work and units:
+_____________________________________________________________________
+
+PER ASSEMBLY (use total specified bead length)
+Volume V = A × L: ____________________________________________________
+Deposited mass m = V × density: ______________________________________
+Input filler mass = deposited mass / efficiency fraction:
+_____________________________________________________________________
+
+FOUR-ASSEMBLY BATCH
+Volume: ______________________________________________________________
+Deposited mass: ______________________________________________________
+Input filler mass: ___________________________________________________
+
+Reasonableness check: Explain why input mass is larger than deposited
+mass under the supplied efficiency assumption:
+_____________________________________________________________________
+_____________________________________________________________________
+
+Why does this calculation not establish an exact electrode count,
+purchase quantity, or adequacy of the specified weld under load?
+_____________________________________________________________________
+_____________________________________________________________________
+
+6. SEPARATE ANGLE-CUT COUPON
+
+Horizontal baseline: __________  Perpendicular rise: _________________
+Diagonal — formula, work and units:
+_____________________________________________________________________
+Cut-line angle from the stated horizontal baseline — work:
+_____________________________________________________________________
+Label the angle reference and explain why it is not automatically a
+machine's displayed angle setting:
+_____________________________________________________________________
+
+7. SEPARATE BEND COUPON (TANGENT STRAIGHT LENGTHS)
+
+Tangent straight length L1: __________  L2: ___________________________
+Inside radius R: __________  Thickness t: __________  K: _____________
+Turn angle in degrees: __________  Converted radians: ________________
+Neutral-axis radius R + Kt — work:
+_____________________________________________________________________
+Bend allowance BA = theta × (R + Kt) — work:
+_____________________________________________________________________
+Flat length = L1 + L2 + BA — work:
+_____________________________________________________________________
+Given width: __________  Geometric blank length × width: ______________
+
+Explain why this sum uses tangent straight lengths, not finished
+outside leg dimensions. Keep this coupon out of the P1/P2 order.
+_____________________________________________________________________
+_____________________________________________________________________
+
+8. CLARIFICATIONS AND EVIDENCE
+
+Identify at least three missing production requirements. For each,
+state the needed information and the next clarification action.
+
+Requirement 1 / source / action:
+_____________________________________________________________________
+_____________________________________________________________________
+Requirement 2 / source / action:
+_____________________________________________________________________
+_____________________________________________________________________
+Requirement 3 / source / action:
+_____________________________________________________________________
+_____________________________________________________________________
+
+Additional assumptions or unresolved conflicts:
+_____________________________________________________________________
+_____________________________________________________________________
+
+Practice question IDs needing review: ________________________________
+Correction made / evidence of revised reasoning:
+_____________________________________________________________________
+_____________________________________________________________________
+
+INSTRUCTOR FORMATIVE FEEDBACK (optional; no course grade weight)
+Drawing control and part interpretation:                    ____ / 20
+BOM, cut list and stock accounting:                         ____ / 25
+Weld interpretation and estimates:                          ____ / 25
+Angle and bend geometry:                                   ____ / 20
+Limits and traceable evidence:                             ____ / 10
+Feedback total:                                            ____ / 100
+
+Next learning action:
+_____________________________________________________________________
+_____________________________________________________________________
+
+Lab Assessment 1 uses its separate instructions, submission evidence
+and scoring. It carries 10% of the course grade; this record does not.
