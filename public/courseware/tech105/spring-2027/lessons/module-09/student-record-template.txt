@@ -1,0 +1,70 @@
+TECH 105 — MODULE 9 PIPE ROUTE AND TAKEOFF READINESS RECORD
+Created December 13, 2026
+Formative preparation only. Use the separate Project Challenge 2 instrument for assessed work.
+
+Learner:
+Date:
+Drawing IDs / revisions:
+
+A. SYSTEM TRACE AND LEGEND (trace)
+System ID:
+Drawing type and units:
+Main route by tags:
+Branch route by tags:
+Instrument tag and connection:
+Tagged component count:
+Information the schematic does not provide:
+
+B. ISOMETRIC SPOOL AND CUT LENGTHS (spool)
+System ID / route points:
+Piece | from/to | span | start takeout | end takeout | net cut | units:
+Fitting IDs and supplied dimensions:
+Joint/end assumptions:
+Corner-span sum:
+Net straight pipe total:
+Fitting arc calculation:
+Developed route centerline:
+Reason these lengths differ:
+
+C. SEPARATE OFFSET (offset)
+Given perpendicular run/rise:
+Reference angle:
+Diagonal formula and result:
+Supplied takeouts at each end:
+Net diagonal pipe:
+Evidence that this coupon is excluded from the spool BOM:
+
+D. DRAINAGE RUN, FALL AND INVERT (drain)
+Route / flow direction:
+Horizontal plan legs and total route run:
+Supplied fall rate and units:
+Fall magnitude in inches and feet:
+Signed grade in stated direction:
+Point | route station | cumulative fall | invert elevation:
+Common datum and elevation reference:
+Unresolved slope/fitting/design requirements:
+
+E. MATERIAL AND STOCK RECORD (takeoff)
+System ID:
+Net pipe pieces and supplied material/nominal size:
+Physical fittings explicitly included:
+Separate stock allocation by bar:
+Purchased length:
+Net pieces:
+Kerf / specified trim loss:
+Retained offcuts:
+Balance check:
+Net utilization:
+Independent exercises excluded:
+
+F. CHECKS, EVIDENCE AND CLARIFICATION (review)
+Formula / units / sign / scope checks:
+Marked drawing filename OR accessible feature/coordinate table:
+Missing requirement 1 and affected action:
+Missing requirement 2 and affected action:
+Missing requirement 3 and affected action:
+Requested current source / specification / manufacturer information:
+What remains on hold:
+Assigned classroom submission location, when supplied:
+
+Typed local notes are not a submission receipt. Attach drawing evidence separately through the assigned workflow. The supplied dimensions and slope are teaching assumptions, not field release or a purchasing authorization.

@@ -1,0 +1,82 @@
+TECH 105 / MODULE 12 / WITHIN SPEC? STUDY RECORD
+Formative lesson preparation — no new course-grade weight
+Student: ____________________  Date: ____________________
+
+Use the supplied classroom drawing set and stated dimensional criteria.
+Cite the sheet, revision, feature and units behind each result.
+Provide an annotated drawing OR an accessible feature/coordinate table.
+Keep full precision while calculating; round only for the requested report.
+This practice record is separate from Lab Assessment 2.
+
+1. DRAWINGS [saved field: drawings]
+Current sheet / revision / view / governing dimensions:
+____________________________________________________________
+Superseded information and current replacement:
+____________________________________________________________
+Identify the datum, centerlines, units and measurement sign convention:
+____________________________________________________________
+
+2. FOUNDATION AND LAYOUT [saved field: layout]
+Feature / coordinate or dimension / nominal / permitted limits / measurement:
+____________________________________________________________
+Show the base and anchor-spacing checks:
+____________________________________________________________
+Distinguish a coordinate, a center-to-center dimension and an edge distance:
+____________________________________________________________
+State the comparison result and any amount outside a stated limit:
+____________________________________________________________
+
+3. SHAFT ALIGNMENT [saved field: alignment]
+Reference shaft / moving shaft / measurement stations / spacing / sign:
+____________________________________________________________
+Signed offset, offset magnitude, slope and angular conversion:
+____________________________________________________________
+Apply the supplied offset and angular criteria separately:
+____________________________________________________________
+Record any geometric correction estimate and explain its sign/basis:
+____________________________________________________________
+List information needed before making an actual machine adjustment:
+____________________________________________________________
+
+4. FITS AND KEYWAY REVIEW [saved field: fits]
+Mating features / hole or slot limits / shaft or key limits / units:
+____________________________________________________________
+Minimum signed clearance = minimum opening - maximum mating part:
+____________________________________________________________
+Maximum signed clearance = maximum opening - minimum mating part:
+____________________________________________________________
+Classify guaranteed clearance, guaranteed interference, or transition:
+____________________________________________________________
+For any actual measurements, compare the measured pair and each part's limits:
+____________________________________________________________
+Keep diametral clearance distinct from radial clearance and key width:
+____________________________________________________________
+
+5. AXIAL STACK AND PERCENT TOLERANCE [saved field: stack]
+Write the full stack relationship with plus and minus signs:
+____________________________________________________________
+Nominal result / minimum result / maximum result / units:
+____________________________________________________________
+Show the endpoint combinations that produce the minimum and maximum:
+____________________________________________________________
+Compare the full range with the supplied gap/assembly requirement:
+____________________________________________________________
+Percent tolerance calculation: specify one-sided deviation or total band:
+____________________________________________________________
+
+6. REVIEW AND CLARIFICATION [saved field: review]
+One independent source/calculation check and any correction:
+____________________________________________________________
+State which given criteria pass, which fail, and what remains unknown:
+____________________________________________________________
+Source-linked clarification request: affected feature, evidence, missing
+information and decision awaiting resolution:
+____________________________________________________________
+Attached marked drawing or equivalent feature/coordinate table:
+____________________________________________________________
+
+This record reviews drawings and supplied measurements. No machine movement,
+shimming, pressing, energizing or physical installation is required.
+A numerical pass establishes only the stated classroom comparison.
+Local draft saving or JSON export is not an LTG submission receipt.
+Attach drawing evidence separately and use the assigned classroom workflow.

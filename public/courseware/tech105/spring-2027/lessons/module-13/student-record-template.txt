@@ -1,0 +1,77 @@
+TECH 105 / MODULE 13 / PREPARE THE ORDER
+Formative studio record — no new course-grade weight
+Student: ____________________  Date: ____________________
+
+Use the current classroom drawing register, material marks and supplied pricing.
+Cite each input's sheet, revision, feature and unit. Preserve old and current
+information as separate records; do not overwrite the source revision.
+Provide an annotated comparison drawing OR an accessible feature/change table.
+Keep full precision until the required whole-package or currency rounding step.
+
+1. REVISIONS [saved field: revisions]
+Sheet / current revision / purpose / status:
+____________________________________________________________
+Changed dimension / material / deleted item / added item / modified route:
+Old value and source -> current value and source -> quantity/cost consequence:
+____________________________________________________________
+Explain which markup or field note is still unverified and why it does not
+automatically replace the issued revision:
+____________________________________________________________
+
+2. NET TAKEOFF [saved field: takeoff]
+Item mark / material / count or geometry / net quantity / unit / source:
+____________________________________________________________
+Show applicable length/area conversions. Keep count, length, area and purchased
+packages separate. List included and excluded scope:
+____________________________________________________________
+Check the drawing against the schedule/BOM without counting repeated views twice:
+____________________________________________________________
+
+3. ORDER QUANTITIES [saved field: order]
+Item / net quantity / assigned reserve basis / adjusted requirement / package
+size or stock length / whole package count / purchased quantity / remainder:
+____________________________________________________________
+Show the rounding rule and a feasible cut allocation where whole pieces matter:
+____________________________________________________________
+Separate net pieces, kerf/trim, deliberate reserve and usable leftover stock:
+____________________________________________________________
+Identify any unresolved procurement/fabrication detail rather than inventing it:
+____________________________________________________________
+
+4. COST RECORD [saved field: cost]
+Item / purchased package quantity / unit price basis / extended cost:
+____________________________________________________________
+Material subtotal / supplied delivery charge / base estimate:
+____________________________________________________________
+Budget contingency basis and amount / resulting classroom budget:
+____________________________________________________________
+Explain why money contingency does not add physical material and why supplied
+prices do not constitute a supplier quote or complete project cost:
+____________________________________________________________
+Record at least one spreadsheet formula and its referenced inputs:
+____________________________________________________________
+
+5. REVISION AND FIELD RECORDS [saved field: records]
+Change/field-note ID / observed or proposed condition / dimensions/datum /
+source evidence / status / reviewer or authorization still needed:
+____________________________________________________________
+Explain the difference between a field markup, an issued change and a verified
+record/as-built deliverable under this exercise's document register:
+____________________________________________________________
+List the drawings, schedule, BOM, quantities and cost rows affected by the change:
+____________________________________________________________
+
+6. REVIEW AND CLARIFICATION [saved field: review]
+One arithmetic/source/formula check and any correction made:
+____________________________________________________________
+Source-linked clarification request: affected item, unresolved fact, evidence,
+and ordering/fabrication/record decision awaiting resolution:
+____________________________________________________________
+List your annotated drawings or equivalent feature/change table:
+____________________________________________________________
+
+This is an estimating and document-reading exercise. The workbook and local
+record support practice; they do not issue a purchase, release fabrication or
+certify installed conditions. JSON export contains typed responses only.
+Attach visual evidence separately and submit through the assigned classroom
+workflow when available. Local saving or downloading is not an LTG receipt.

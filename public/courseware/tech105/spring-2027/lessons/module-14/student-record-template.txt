@@ -1,0 +1,74 @@
+TECH 105 / MODULE 14 / DIAGNOSE FROM THE DIAGRAM
+Formative study record — no course-grade weight
+Student: ____________________  Date: ____________________
+
+Use the four current classroom sheets and their text alternatives.
+All identities, measurements and acceptance values are fictional supplied data.
+No vehicle work, energized testing, replacement or repair is required.
+
+1. IDENTITY AND DOCUMENTS [saved field: identity]
+Training unit / model year / engine / transmission / option:
+____________________________________________________________
+Sheet / current revision / purpose / applicability evidence:
+____________________________________________________________
+Rejected variant and reason; note how this training ID differs from a real VIN:
+____________________________________________________________
+
+2. CIRCUIT AND EVIDENCE [saved field: circuit]
+Main load route and separate control route, in tag/cavity order:
+____________________________________________________________
+Reference symbol state versus supplied measurement condition:
+____________________________________________________________
+Voltage references / supply drop / motor voltage / return drop / loop check:
+____________________________________________________________
+Criterion and evidence-supported conclusion:
+____________________________________________________________
+Next more local evidence request and what remains unproven:
+____________________________________________________________
+Explain why the zero-current snapshot does not prove loaded performance:
+____________________________________________________________
+
+3. CONNECTOR AND HARNESS [saved field: harness]
+Connector side / viewpoint / latch orientation / cavity / function:
+____________________________________________________________
+Route endpoints and units / leg total / end allowances / service loop:
+____________________________________________________________
+Bundle quantity and total allowance; distinguish individual conductors:
+____________________________________________________________
+Missing fabrication/routing information:
+____________________________________________________________
+
+4. ASSEMBLY AND DRIVE [saved field: assembly]
+Part marks / descriptions / quantities / axial order:
+____________________________________________________________
+Torque note / component / unit / conditions / supplied conversion:
+____________________________________________________________
+Individual bore and journal limits / new clearance range / measured clearance:
+____________________________________________________________
+Separate worn-pair service comparison and criterion:
+____________________________________________________________
+Ideal timing ratio and what it does not establish:
+____________________________________________________________
+
+5. SYSTEM FLOWS [saved field: flows]
+Trace powertrain, coolant (state noted), intake/exhaust, fuel/ignition and
+vacuum evacuation. Name the medium and use the local line legend:
+____________________________________________________________
+Distinguish mechanical links, control signals and fluid paths:
+____________________________________________________________
+Count repeated views of the same identified component once. Generic pump/filter
+names alone do not establish shared identity. Keep independent topologies clear:
+____________________________________________________________
+
+6. REVIEW AND CLARIFICATION [saved field: review]
+One checked source, arithmetic or interpretation correction:
+____________________________________________________________
+Source-linked clarification: sheet/feature, missing evidence and next decision:
+____________________________________________________________
+Annotated drawings OR accessible source/feature table:
+____________________________________________________________
+
+JSON export includes typed responses only; attach drawing evidence separately.
+Local draft saving and downloading are not LTG submission receipts.
+Obtain the independent Project Challenge 3 package through the assigned
+classroom workflow. This study record is not its graded submission.

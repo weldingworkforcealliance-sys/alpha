@@ -3,6 +3,8 @@
 import { useEffect, useState } from 'react';
 import { useParams } from 'next/navigation';
 import { getSupabase } from '@/lib/supabase-browser';
+import type { MeasurementConfig } from '@/lib/tech105-measurement';
+import Tech105Assessment, { Tech105Recovery } from '../Tech105Assessment';
 
 type Question={
   key:string;
@@ -10,10 +12,12 @@ type Question={
   text:string;
   domain:string;
   type:'mc'|'text';
+  interaction?:MeasurementConfig|{kind:'numeric'}|null;
   options:Record<string,string>|null
 };
 
 type SessionInfo={
+  runtime_version?:number;
   session_id:string;
   session_name:string;
   assessment_title:string;
@@ -47,7 +51,14 @@ export default function StudentAssessmentPage(){
 
   useEffect(()=>{
     (async()=>{
-      const {data,error:e}=await supabase.rpc('get_classroom_assessment',{p_join_code:String(code).toUpperCase()});
+      const args={p_join_code:String(code).toUpperCase()};
+      let response=await supabase.rpc('get_tech105_classroom_assessment',args);
+      // Older deployments can still serve ordinary classrooms. Never retry a
+      // rejected/ended session through another runtime.
+      if(response.error&&['PGRST202','42883'].includes(response.error.code)){
+        response=await supabase.rpc('get_classroom_assessment',args);
+      }
+      const {data,error:e}=response;
       if(e){setError(e.message);return;}
       const payload=data as {session:SessionInfo;questions:Question[]};
       setInfo(payload.session);
@@ -63,7 +74,7 @@ export default function StudentAssessmentPage(){
   },[code,storageKey,supabase]);
 
   useEffect(()=>{
-    if(!info||result)return;
+    if(!info||info.runtime_version===1||info.runtime_version===2||result)return;
     localStorage.setItem(storageKey,JSON.stringify({name,studentId,teamMembers,answers}));
   },[answers,info,name,result,storageKey,studentId,teamMembers]);
 
@@ -189,8 +200,11 @@ export default function StudentAssessmentPage(){
     </>;
   };
 
-  if(error&&!info)return <main className="center"><div><h1>Unable to Join</h1><p>{error}</p></div><style jsx>{styles}</style></main>;
+  if(error&&!info)return <Tech105Recovery key={String(code)} code={String(code)} fallback={error}><main className="center"><div><h1>Unable to Join</h1><p>{error}</p></div><style jsx>{styles}</style></main></Tech105Recovery>;
   if(!info)return <main className="center">Opening assessment…<style jsx>{styles}</style></main>;
+
+  if(info.runtime_version===2)return <Tech105Assessment key={String(code)} code={String(code)} info={info} questions={questions}/>;
+  if(info.runtime_version===1)return <main className="center"><div><h1>Activity unavailable</h1><p>This activity uses an earlier course runtime. Ask your instructor to open a current activity. Saved work has not been erased.</p></div><style jsx>{styles}</style></main>;
 
   if(result)return <main className="center">
     <div className="card result">

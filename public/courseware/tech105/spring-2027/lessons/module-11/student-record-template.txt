@@ -1,0 +1,71 @@
+TECH 105 / MODULE 11 / CIRCUIT TRACE REPORT
+Formative studio record — no new course-grade weight
+Student: ____________________  Date: ____________________
+
+Use the supplied classroom drawings and calculation assumptions. Cite the sheet,
+revision, circuit/route mark and units behind each result. Annotate a copy of a
+drawing OR provide an accessible feature/connection table with the same evidence.
+Keep full calculator precision until the final stated rounding step.
+
+1. DRAWINGS [saved field: drawings]
+List the current sheet register and the purpose of each view:
+Sheet / revision / view type / information obtained:
+____________________________________________________________
+Identify the superseded information and its current replacement:
+____________________________________________________________
+Explain why a single-line connection is not a physical conduit length:
+____________________________________________________________
+
+2. CIRCUIT TRACE [saved field: trace]
+Trace the assigned power circuit from source through protection and control to load:
+Source -> protection -> control -> load, with sheet/tag references:
+____________________________________________________________
+Describe the separate control supply and the Start / hold / Stop sequence:
+____________________________________________________________
+Identify what NO and NC mean in the drawing's stated normal condition:
+____________________________________________________________
+Record the shown physical route and where routing detail ends:
+____________________________________________________________
+
+3. LOAD RECORD [saved field: loads]
+Circuit / quantity / assigned VA per unit / connected VA / voltage / arithmetic A:
+____________________________________________________________
+Panel connected-load sum and current-equivalent calculation:
+____________________________________________________________
+Explain VA versus W, the supplied assumptions, and what the sum does not establish:
+____________________________________________________________
+
+4. ROUTE AND LENGTH RECORD [saved field: route]
+Route / segment reference / dimension basis / length / units:
+____________________________________________________________
+Show the route-length, bend-detail and conductor-length calculations separately:
+____________________________________________________________
+Explain which allowances are included and which fabrication quantities remain open:
+____________________________________________________________
+
+5. CONDUIT FILL RECORD [saved field: fill]
+Conductor group / count / supplied outside area / group area:
+____________________________________________________________
+Candidate raceway / supplied inside diameter / inside area / occupied area / fill %:
+____________________________________________________________
+Compare the unrounded result with the supplied exercise threshold:
+____________________________________________________________
+Check the stated expansion case and any whole-conductor capacity result:
+____________________________________________________________
+Explain why passing this geometric comparison does not select conductor ampacity,
+overcurrent protection, conduit type or an approved installation:
+____________________________________________________________
+
+6. REVIEW AND CLARIFICATION [saved field: review]
+One calculation/source check and any correction made:
+____________________________________________________________
+Source-linked clarification request (affected feature, missing information,
+calculation evidence, decision awaiting resolution):
+____________________________________________________________
+List your attached drawing markup or equivalent feature/connection table:
+____________________________________________________________
+
+This record is a drawing-reading and arithmetic exercise. It does not require
+energizing, opening or testing electrical equipment. Local saving or JSON export
+is not an LTG submission receipt; attach visual evidence separately and use the
+instructor-assigned classroom workflow when available.

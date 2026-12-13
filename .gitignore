@@ -43,3 +43,7 @@ yarn-error.log*
 Thumbs.db
 .AppleDouble
 .LSOverride
+
+# Local Supabase CLI state
+/supabase/.temp/
+.netlify/

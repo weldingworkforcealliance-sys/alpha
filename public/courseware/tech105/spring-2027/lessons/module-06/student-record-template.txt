@@ -1,0 +1,71 @@
+TECH 105 / MODULE 6 / SITE GRADE RECORD
+Name:
+Date:
+Class/section:
+Working record only. This is not an LTG submission receipt.
+
+1. DRAWING AND DATUM REGISTER
+Sheet ID | Revision | Purpose | Horizontal units | Elevation units
+Local datum:
+What BM-1 identifies:
+Why BM-1 elevation is not automatically adjacent ground level:
+
+2. PLAN AND CONTOURS
+Contour interval:
+Direction of decreasing EXISTING elevation:
+Alignment direction of increasing station:
+Why existing-surface direction and proposed-alignment direction differ:
+
+3. STATION AND PROFILE TABLE
+Station | Distance from 0+00 (ft) | EG (ft) | PG (ft) | PG-EG (ft) | Fill/cut/match and magnitude
+
+0+00:
+0+40:
+0+80:
+1+20:
+1+60:
+
+4. GRADE CALCULATION
+Travel direction:
+Start/end elevations:
+Horizontal run:
+Signed change:
+Formula/substitution:
+Signed eastward grade (increasing station):
+Signed westward grade (reverse direction):
+Intermediate station/elevation check and calculation:
+Positive fall magnitude and total fall:
+Equivalent inches per horizontal foot:
+Why not use the profile's apparent drawn angle or sloping length:
+
+5. PAD GRADING
+Corner | EG | PG | Signed difference | Fill depth
+P1:
+P2:
+P3:
+P4:
+
+Plan area calculation:
+Average corner depth:
+Why the planar/all-fill method applies:
+Theoretical volume in cubic feet:
+Conversion to cubic yards:
+Reporting precision:
+What the result excludes:
+
+6. INTERPRETATION
+Why mixed cut/fill cannot be averaged into "no work":
+Why alignment point depths alone do not establish corridor volume:
+At least three clarification requests before a construction or procurement use:
+1.
+2.
+3.
+
+7. EVIDENCE
+Attach a marked drawing or an accessible point/station table.
+Identify the sheet/input for each result.
+Use the written dimensions and elevations, not a screen ruler.
+
+8. REVIEW
+Check station convention, common datum, units, grade direction, cut/fill sign, and cubic-unit conversion.
+Export this record and submit only through the instructor-assigned workflow.
