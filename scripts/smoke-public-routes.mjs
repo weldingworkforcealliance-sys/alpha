@@ -7,6 +7,9 @@ const publicRoutes = [
   '/reset-password',
   '/training/login',
   '/demo',
+  '/tech105/join',
+  '/tech105/join/SMOKE27',
+  '/courseware/tech105/spring-2027/lessons/index.html',
 ];
 
 const protectedRoutes = [
@@ -14,6 +17,7 @@ const protectedRoutes = [
   ['/agenda', '/login'],
   ['/resources', '/login'],
   ['/classroom', '/login'],
+  ['/classroom/tech105', '/login'],
   ['/attendance', '/login'],
   ['/time-clock', '/login'],
   ['/reports', '/login'],
